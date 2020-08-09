@@ -1,5 +1,5 @@
 Welcome to the hackathon_project-chrome_extension wiki!
-![Time Waste Tracker](https://imgur.com/QZP8QrD)
+![Time Waste Tracker](https://i.imgur.com/GuBTlHd.png)
 
 
 ## Time Waster Tracker (A Tracker to track your waste time on your listing websites.)
